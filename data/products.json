@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Backpack",
+    "price": 109.95,
+    "description": "Perfect for daily use",
+    "category": "bags",
+    "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg"
+  },
+  {
+    "id": 2,
+    "title": "T-Shirt",
+    "price": 22.3,
+    "description": "Comfortable cotton shirt",
+    "category": "clothes",
+    "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_UL640_QL65_ML3_.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Laptop",
+    "price": 999.99,
+    "description": "High performance laptop",
+    "category": "electronics",
+    "image": "https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_.jpg"
+  }
+]
